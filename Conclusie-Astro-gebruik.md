@@ -1,7 +1,20 @@
-In deze tekst heb ik gekeken naar de mensen die een website gebruiken en hoe ze dat doen. Denk aan bezoekers die de website bekijken, contentbeheerders die de inhoud toevoegen, en ontwikkelaars die de site bouwen. Elk van hen wil iets anders.
+In deze tekst heb ik gekeken naar wie de website gebruikt, op welke apparaten ze dat doen, hoe hun internetverbinding is, en hoe het framework Astro helpt om websites te maken.
 
-Het is belangrijk dat een website goed werkt op allerlei apparaten (zoals telefoons, tablets en computers) en dat hij snel laadt, zelfs als je een trage internetverbinding hebt. Het framework Astro helpt hierbij, omdat het statische pagina’s maakt. Dit betekent dat de site lekker snel is en makkelijk te gebruiken voor zowel de bezoekers als de mensen die eraan werken.
+Er zijn drie soorten gebruikers:
+* Bezoekers: Mensen die de website bekijken om informatie te vinden of iets te kopen.
+* Contentbeheerders: Mensen die de informatie op de website aanpassen.
+* Ontwikkelaars: Mensen die de website bouwen en onderhouden.
 
-Astro heeft veel voordelen, zoals snelheid en goede prestaties voor zoekmachines (SEO). Maar er zijn ook nadelen. Het is nog een vrij nieuw systeem en minder handig voor hele ingewikkelde, dynamische websites.
+Het is heel belangrijk dat de website goed werkt op alle apparaten, zoals computers, telefoons en tablets. Ook moet de website snel laden, of iemand nu een snelle of trage internetverbinding heeft.
 
-Kortom, Astro is heel handig voor het bouwen van snelle websites, maar je moet wel goed nadenken over welk CMS je gebruikt en of de beheerders er goed mee overweg kunnen.
+Astro is een handig hulpmiddel om statische websites te maken. Dit betekent dat de pagina’s al klaar zijn voordat iemand ze bekijkt. Hierdoor laden ze supersnel en zijn ze makkelijker te gebruiken voor ontwikkelaars en contentbeheerders.
+
+Voordelen van Astro:
+* De website laadt snel.
+* Het werkt goed met zoekmachines zoals Google (SEO).
+
+Nadelen van Astro:
+* Het is een nieuw systeem, dus er is nog niet veel hulp of uitleg beschikbaar.
+* Het is minder geschikt voor websites die vaak veranderen of veel interactieve dingen hebben.
+
+Kortom, Astro is heel goed voor simpele websites die snel moeten laden. Maar het is ook belangrijk om te kiezen welk systeem je gebruikt voor de inhoud (CMS) en te kijken of de mensen die de website beheren daar goed mee kunnen werken.
