@@ -11,4 +11,4 @@ Astro is heel fijn om mee te werken voor ontwikkelaars. Je hoeft bijna niks in t
 Astro heeft duidelijke en makkelijke documentatie. Hierdoor kun je snel aan de slag zonder veel te moeten zoeken. De community is vriendelijk en helpt je graag via Discord en GitHub. Problemen worden snel opgelost en je kunt veel leren van andere gebruikers. Dit maakt het ontwikkelen met Astro een leuke ervaring!
 
 ## Duidelijke Interface (API)
-De API van Astro is superduidelijk. Je kunt makkelijk componenten gebruiken van frameworks zoals React, Vue, en Svelte. En het beste? Je hebt niet de nadelen van deze zware frameworks! Dit betekent dat je als ontwikkelaar veel vrijheid hebt, terwijl Astro op de achtergrond zorgt dat alles snel en soepel werkt.
+De API van Astro is superduidelijk. Je kunt makkelijk componenten gebruiken van frameworks zoals React, Vue, en Svelte. Je hebt niet de nadelen van zware frameworks. Dit betekent dat je als ontwikkelaar veel vrijheid hebt, terwijl Astro op de achtergrond zorgt dat alles snel en soepel werkt.
