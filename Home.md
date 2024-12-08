@@ -1,4 +1,4 @@
-In deze wiki ga ik het hebben over Astro, een innovatief webframework dat steeds populairder wordt voor het bouwen van snelle en efficiënte websites. Astro richt zich niet alleen op optimale prestaties voor de gebruiker, maar ook op een prettige ontwikkelervaring en gebruiksvriendelijke opties.
+In deze wiki ga ik het hebben over Astro, een innovatief webframework dat steeds populairder wordt voor het bouwen van snelle websites. Astro richt zich niet alleen op optimale prestaties voor de gebruiker, maar ook op een prettige ontwikkelervaring en gebruiksvriendelijke opties.
 
 We zullen Astro bespreken aan de hand van de volgende punten:
 
